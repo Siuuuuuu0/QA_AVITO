@@ -1,0 +1,14 @@
+[
+  {
+    "createdAt": "2026-04-05 15:38:55.032016 +0300 +0300",
+    "id": "c0aaf8fe-fd92-49c4-b37a-cb161cc1e2cd",
+    "name": "E2E full flow",
+    "price": 1500,
+    "sellerId": 296946,
+    "statistics": {
+      "contacts": 2,
+      "likes": 5,
+      "viewCount": 10
+    }
+  }
+]
